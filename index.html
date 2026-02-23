@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AP Computers — Belgaum's Most Trusted Tech Repair Experts</title>
+  <meta name="description"
+    content="Laptop repair, refurbished laptops, printer repair & more in Belgaum. Free diagnostic check. Same-day service. 30-day warranty. Call 9945359032." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+
+
+  <!-- NAV -->
+  <nav>
+    <a class="logo-img" href="#hero">
+      <svg width="48" height="48" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="100" cy="100" r="98" fill="white" stroke="#ddd" stroke-width="2" />
+        <!-- Red A shape -->
+        <polygon points="52,145 90,55 108,55 75,145" fill="#E8192C" />
+        <polygon points="72,115 108,115 100,95 80,95" fill="white" />
+        <polygon points="95,55 128,55 148,145 110,145 104,125 126,125 112,82 100,82" fill="white" />
+        <!-- Black P shape -->
+        <rect x="98" y="55" width="18" height="90" fill="#111" />
+        <path d="M98 55 Q145 55 145 85 Q145 115 98 115 Z" fill="#111" />
+        <path d="M116 68 Q132 68 132 85 Q132 102 116 102 L116 68Z" fill="white" />
+        <!-- Red accent bar bottom of P -->
+        <rect x="118" y="125" width="28" height="14" rx="3" fill="#E8192C" />
+        <!-- COMPUTERS text -->
+        <text x="100" y="178" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="18"
+          font-weight="900" fill="#111" letter-spacing="1">COMPUTERS</text>
+      </svg>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#refurbished">Refurbished</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#location">Location</a></li>
+      <li><a href="#book" class="btn-nav">Book Repair</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services">Services</a>
+    <a href="#refurbished">Refurbished</a>
+    <a href="#why">Why Us</a>
+    <a href="#location">Location</a>
+    <a href="#book" class="btn-nav-mob">Book Repair</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero" class="page-top">
+    <!-- LEFT -->
+    <div class="hero-left">
+      <div class="hero-badge fade-up">
+        <span class="pulse-dot"></span> Belgaum's Trusted Tech Experts Since Day One
+      </div>
+      <h1 class="hero-h1">
+        <span class="reveal-word" style="--d:0.05s">Your Laptop </span><span class="reveal-word" style="--d:0.2s"><span
+            class="cycle-word" id="cycleWord">Fixed.</span></span><br>
+        <span class="reveal-word shimmer-line" style="--d:0.38s">Right. Fast.</span><br>
+        <span class="reveal-word" style="--d:0.55s">Guaranteed.</span>
+      </h1>
+      <p class="hero-sub" id="heroSub">
+        From a dead screen to a virus-hit hard drive — we fix it all. Walk in, get a free diagnosis, and leave with a
+        laptop that works like new. No guesswork. No overcharging. Just honest experts who know their craft.
+      </p>
+      <div class="cta-row fade-up">
+        <a href="https://wa.me/919945359032" target="_blank" class="btn-primary">💬 WhatsApp Us</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="num"><span class="count-num" data-target="500" data-suffix="+">0</span><sup>+</sup></div>
+          <div class="lbl">Happy Customers</div>
+        </div>
+        <div class="stat-item">
+          <div class="num"><span class="count-num" data-target="6" data-suffix="+">0</span><sup>+</sup></div>
+          <div class="lbl">Brands Serviced</div>
+        </div>
+        <div class="stat-item">
+          <div class="num"><span class="count-num" data-target="24" data-suffix="">0</span><sup
+              style="font-size:1rem">hr</sup></div>
+          <div class="lbl">Quick Turnaround</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT — STUNNING ORBITAL ANIMATION -->
+    <div class="device-canvas" id="heroCanvas">
+      <!-- Particle canvas -->
+      <canvas id="particleCanvas"></canvas>
+
+      <!-- Orbit system -->
+      <div class="orbit-system">
+        <!-- Pulsing rings -->
+        <div class="pulse-ring pr1"></div>
+        <div class="pulse-ring pr2"></div>
+        <div class="pulse-ring pr3"></div>
+
+        <!-- Scan beam -->
+        <div class="scan-beam"></div>
+
+        <!-- Orbit tracks -->
+        <div class="orbit-track ot1"></div>
+        <div class="orbit-track ot2"></div>
+        <div class="orbit-track ot3"></div>
+
+        <!-- Central laptop -->
+        <div class="orbit-center">
+          <div class="center-glow"></div>
+          <svg width="180" height="120" viewBox="0 0 160 108" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="4" width="144" height="88" rx="10" fill="#111" stroke="rgba(255,255,255,0.15)"
+              stroke-width="1.5" />
+            <rect x="14" y="10" width="132" height="76" rx="5" fill="#000" />
+            <rect x="14" y="10" width="132" height="76" rx="5" fill="url(#cscreenGrad)" />
+            <defs>
+              <radialGradient id="cscreenGrad" cx="50%" cy="40%" r="60%">
+                <stop offset="0%" stop-color="rgba(255,255,255,0.18)" />
+                <stop offset="60%" stop-color="rgba(100,100,100,0.06)" />
+                <stop offset="100%" stop-color="rgba(0,0,0,0.95)" />
+              </radialGradient>
+            </defs>
+            <!-- screen lines -->
+            <rect x="22" y="22" width="60" height="3" rx="1.5" fill="rgba(255,255,255,0.2)" />
+            <rect x="22" y="30" width="90" height="3" rx="1.5" fill="rgba(255,255,255,0.12)" />
+            <rect x="22" y="38" width="75" height="3" rx="1.5" fill="rgba(255,255,255,0.12)" />
+            <rect x="22" y="46" width="50" height="3" rx="1.5" fill="rgba(255,255,255,0.08)" />
+            <!-- cursor blink -->
+            <rect x="22" y="58" width="3" height="14" rx="1" fill="rgba(255,255,255,0.7)" class="cursor-blink" />
+            <!-- keyboard -->
+            <rect x="0" y="94" width="160" height="14" rx="5" fill="#1a1a1a" stroke="rgba(255,255,255,0.1)"
+              stroke-width="1" />
+            <rect x="55" y="96" width="50" height="5" rx="2.5" fill="#222" />
+          </svg>
+          <div class="center-label">DIAGNOSTIC ACTIVE</div>
+        </div>
+
+        <!-- Orbiting: Monitor (orbit 1, fast) -->
+        <div class="orb-wrapper ob1">
+          <div class="orb-device" data-tip="🖥️ Same-Day Service">
+            <div class="orb-glow"></div>
+            <svg width="80" height="72" viewBox="0 0 130 120" fill="none">
+              <rect x="4" y="4" width="122" height="78" rx="8" fill="#111" stroke="rgba(255,255,255,0.15)"
+                stroke-width="1.5" />
+              <rect x="10" y="10" width="110" height="66" rx="4" fill="#000" />
+              <rect x="10" y="10" width="110" height="66" rx="4" fill="rgba(255,255,255,0.06)" />
+              <rect x="54" y="82" width="22" height="22" rx="2" fill="#1a1a1a" />
+              <rect x="36" y="104" width="58" height="10" rx="5" fill="#222" />
+              <circle cx="65" cy="7" r="2" fill="rgba(255,255,255,0.2)" />
+            </svg>
+            <div class="orb-tip">🖥️ Same-Day Service</div>
+          </div>
+        </div>
+
+        <!-- Orbiting: Printer (orbit 2, medium) -->
+        <div class="orb-wrapper ob2">
+          <div class="orb-device" data-tip="🖨️ Canon & Epson Experts">
+            <div class="orb-glow"></div>
+            <svg width="70" height="56" viewBox="0 0 110 88" fill="none">
+              <rect x="4" y="24" width="102" height="46" rx="7" fill="#111" stroke="rgba(255,255,255,0.15)"
+                stroke-width="1.5" />
+              <rect x="18" y="4" width="74" height="20" rx="4" fill="#1a1a1a" stroke="rgba(255,255,255,0.08)"
+                stroke-width="1" />
+              <rect x="12" y="40" width="86" height="4" rx="2" fill="#000" />
+              <rect x="18" y="72" width="74" height="14" rx="4" fill="#1a1a1a" />
+              <circle cx="84" cy="36" r="4" fill="rgba(232,25,44,0.7)" />
+              <rect x="22" y="6" width="66" height="2" rx="1" fill="rgba(255,255,255,0.4)" />
+              <rect x="22" y="9" width="50" height="2" rx="1" fill="rgba(255,255,255,0.2)" />
+            </svg>
+            <div class="orb-tip">🖨️ Canon &amp; Epson Experts</div>
+          </div>
+        </div>
+
+        <!-- Orbiting: Keyboard (orbit 3, slow) -->
+        <div class="orb-wrapper ob3">
+          <div class="orb-device" data-tip="⌨️ Genuine Parts. Always.">
+            <div class="orb-glow"></div>
+            <svg width="90" height="34" viewBox="0 0 140 52" fill="none">
+              <rect x="2" y="2" width="136" height="48" rx="8" fill="#111" stroke="rgba(255,255,255,0.15)"
+                stroke-width="1.5" />
+              <g fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.08)" stroke-width="0.5">
+                <rect x="8" y="8" width="10" height="8" rx="2" />
+                <rect x="21" y="8" width="10" height="8" rx="2" />
+                <rect x="34" y="8" width="10" height="8" rx="2" />
+                <rect x="47" y="8" width="10" height="8" rx="2" />
+                <rect x="60" y="8" width="10" height="8" rx="2" />
+                <rect x="73" y="8" width="10" height="8" rx="2" />
+                <rect x="86" y="8" width="10" height="8" rx="2" />
+                <rect x="99" y="8" width="10" height="8" rx="2" />
+                <rect x="8" y="19" width="14" height="8" rx="2" />
+                <rect x="25" y="19" width="10" height="8" rx="2" />
+                <rect x="38" y="19" width="10" height="8" rx="2" />
+                <rect x="51" y="19" width="10" height="8" rx="2" />
+                <rect x="64" y="19" width="10" height="8" rx="2" />
+                <rect x="77" y="19" width="10" height="8" rx="2" />
+                <rect x="90" y="19" width="10" height="8" rx="2" />
+                <rect x="8" y="30" width="18" height="8" rx="2" />
+                <rect x="29" y="30" width="10" height="8" rx="2" />
+                <rect x="42" y="30" width="10" height="8" rx="2" />
+                <rect x="55" y="30" width="10" height="8" rx="2" />
+                <rect x="68" y="30" width="10" height="8" rx="2" />
+                <rect x="81" y="30" width="10" height="8" rx="2" />
+                <rect x="8" y="41" width="10" height="7" rx="2" />
+                <rect x="21" y="41" width="10" height="7" rx="2" />
+                <rect x="34" y="41" width="60" height="7" rx="2" />
+                <rect x="97" y="41" width="10" height="7" rx="2" />
+              </g>
+            </svg>
+            <div class="orb-tip">⌨️ Genuine Parts. Always.</div>
+          </div>
+        </div>
+
+        <!-- Orbiting: Mouse (orbit 1, opposite phase) -->
+        <div class="orb-wrapper ob4">
+          <div class="orb-device" data-tip="🖱️ Accessories In Stock">
+            <div class="orb-glow"></div>
+            <svg width="44" height="62" viewBox="0 0 70 100" fill="none">
+              <path d="M6 40 Q6 6 35 6 Q64 6 64 40 L64 68 Q64 94 35 94 Q6 94 6 68 Z" fill="#111"
+                stroke="rgba(255,255,255,0.15)" stroke-width="1.5" />
+              <line x1="35" y1="6" x2="35" y2="44" stroke="rgba(255,255,255,0.12)" stroke-width="1" />
+              <rect x="29" y="46" width="12" height="18" rx="6" fill="rgba(255,255,255,0.15)" />
+            </svg>
+            <div class="orb-tip">🖱️ Accessories In Stock</div>
+          </div>
+        </div>
+
+        <!-- HUD overlays -->
+        <div class="hud-tl"><span class="hud-dot"></span>DIAGNOSTIC<br><span class="hud-val">● ACTIVE</span></div>
+        <div class="hud-br">SYS CHECK<br><span class="hud-val">98% OK</span></div>
+        <div class="hud-tr">REPAIR TIME<br><span class="hud-val">24 HRS</span></div>
+      </div>
+
+      <!-- Stat badges -->
+      <div class="stat-badge badge-rating">⭐ 4.9 Google Rating</div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <div id="trust">
+    <div class="trust-inner">
+      <div class="trust-item fade-up"><span class="ti">🛡️</span> Free Diagnostic. No Obligation.</div>
+      <div class="trust-item fade-up"><span class="ti">⚡</span> Same-Day Repair Available</div>
+      <div class="trust-item fade-up"><span class="ti">🏭</span> Genuine Spare Parts</div>
+      <div class="trust-item fade-up"><span class="ti">🏢</span> Corporate Accounts Welcome</div>
+      <div class="trust-item fade-up"><span class="ti">📞</span> <a href="tel:9945359032"
+          style="color:inherit;text-decoration:none">9945359032</a> — Call Anytime</div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services" class="section">
+    <div class="section-tag fade-up">What We Fix &amp; Service</div>
+    <h2 class="section-heading fade-up">Expert Repairs.<br>Every Device. Every Brand.</h2>
+    <p class="section-sub fade-up">Whether your screen cracked last night or your printer stopped mid-deadline — our
+      certified technicians have seen it all, and fixed it all.</p>
+    <div class="services-grid">
+      <div class="service-card featured fade-up">
+        <div class="ribbon">MOST POPULAR</div>
+        <div class="service-icon">💻</div>
+        <h3>Laptop Repair &amp; Service</h3>
+        <p>Screen replacement, motherboard repair, battery replacement, keyboard issues, heating problems, virus
+          removal, Windows reinstallation — all handled by brand-certified technicians.</p>
+        <a href="#book" class="card-link">Book a Repair →</a>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon">🖨️</div>
+        <h3>Printer Repair &amp; Service</h3>
+        <p>Ink smearing, paper jamming, connectivity failures — we repair HP, Canon, Epson printers at your doorstep or
+          in-store. Toner refill also available at unbeatable rates.</p>
+        <a href="#book" class="card-link">Get Printer Fixed →</a>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon">🖥️</div>
+        <h3>Desktop Repair &amp; Service</h3>
+        <p>RAM upgrades, hard drive replacements, PSU failures, OS issues, networking — we restore your desktop to peak
+          performance with genuine spare parts and a post-repair guarantee.</p>
+        <a href="#book" class="card-link">Fix My Desktop →</a>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon">🖋️</div>
+        <h3>Toner Refill</h3>
+        <p>Don't throw away your cartridge. Our professional refills extend life and print quality at a fraction of the
+          replacement cost. Walk in and walk out in 20 minutes.</p>
+        <a href="#book" class="card-link">Refill Now →</a>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon">🛠️</div>
+        <h3>Software &amp; Data Issues</h3>
+        <p>Virus removal, data recovery, Windows/macOS installation, driver updates, performance tuning — software
+          problems are often faster to fix than you think.</p>
+        <a href="#book" class="card-link">Fix Software Issues →</a>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-icon">🔩</div>
+        <h3>Spare Parts Supply</h3>
+        <p>Need a specific part? We stock genuine and compatible spare parts for HP, Dell, Lenovo, Acer, ASUS and Apple
+          devices. Available individually or in bulk for corporate clients.</p>
+        <a href="https://wa.me/919945359032" target="_blank" class="card-link">Check Availability →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRANDS -->
+  <section id="brands" class="section" style="background:var(--navy)">
+    <div style="text-align:center">
+      <div class="section-tag fade-up">Brands We Service</div>
+      <h2 class="section-heading fade-up">Certified Across Every Major Brand</h2>
+      <p class="section-sub fade-up" style="margin:0 auto 0">We don't pick and choose. From premium Apple MacBooks to
+        budget Acer laptops, our technicians are trained and equipped to handle it all.</p>
+    </div>
+    <div class="marquee-outer">
+      <div class="marquee-track">
+        <div class="brand-badge" style="color:#0096D6">HP</div>
+        <div class="brand-badge" style="color:#007DB8">DELL</div>
+        <div class="brand-badge" style="color:#E2231A">Lenovo</div>
+        <div class="brand-badge" style="color:#A8A8A8">Apple</div>
+        <div class="brand-badge" style="color:#83C441">Acer</div>
+        <div class="brand-badge" style="color:#009BDE">ASUS</div>
+        <div class="brand-badge" style="color:#C13B3B">Canon</div>
+        <div class="brand-badge" style="color:#3B7BC1">EPSON</div>
+        <!-- duplicate for seamless loop -->
+        <div class="brand-badge" style="color:#0096D6">HP</div>
+        <div class="brand-badge" style="color:#007DB8">DELL</div>
+        <div class="brand-badge" style="color:#E2231A">Lenovo</div>
+        <div class="brand-badge" style="color:#A8A8A8">Apple</div>
+        <div class="brand-badge" style="color:#83C441">Acer</div>
+        <div class="brand-badge" style="color:#009BDE">ASUS</div>
+        <div class="brand-badge" style="color:#C13B3B">Canon</div>
+        <div class="brand-badge" style="color:#3B7BC1">EPSON</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REFURBISHED -->
+  <section id="refurbished" class="section">
+    <div class="refurb-grid">
+      <div>
+        <div class="section-tag fade-up">Refurbished Laptops</div>
+        <h2 class="section-heading fade-up">Premium Performance.<br>Honest Price.</h2>
+        <p class="section-sub fade-up">Our refurbished laptops go through a rigorous 25-point quality check before
+          reaching your hands. These aren't throwaway machines — they're reliable workhorses at half the price.</p>
+        <ul class="checklist">
+          <li class="fade-up"><span class="ck">✓</span> Every unit tested across hardware, battery, display, and ports
+          </li>
+          <li class="fade-up"><span class="ck">✓</span> Fresh OS installation — no leftover data from previous users
+          </li>
+          <li class="fade-up"><span class="ck">✓</span> 30-day replacement warranty on every unit</li>
+          <li class="fade-up"><span class="ck">✓</span> Bulk pricing available for offices, startups and institutions
+          </li>
+          <li class="fade-up"><span class="ck">✓</span> Brands: HP, Dell, Lenovo, Apple — all available in stock</li>
+          <li class="fade-up"><span class="ck">✓</span> Accessories included where available (charger, bag, mouse)</li>
+        </ul>
+        <a href="https://wa.me/919945359032?text=Hi%2C+I%27m+interested+in+refurbished+laptops" target="_blank"
+          class="btn-gold fade-up">💬 Ask About Stock &amp; Pricing</a>
+      </div>
+      <div class="product-cards">
+        <div class="product-card fade-up">
+          <div class="product-icon">💻</div>
+          <div class="product-info">
+            <h4>HP ProBook / EliteBook</h4>
+            <p>Core i5/i7 · 8-16GB RAM · SSD</p>
+          </div>
+          <div class="product-price">
+            <span class="price-lbl">Best Price</span>
+            <span class="price-sub" style="color:var(--gold)">Ask for stock</span>
+          </div>
+        </div>
+        <div class="product-card fade-up">
+          <div class="product-icon">🖥️</div>
+          <div class="product-info">
+            <h4>Dell Latitude / Inspiron</h4>
+            <p>Core i3/i5 · 4-8GB RAM · HDD/SSD</p>
+          </div>
+          <div class="product-price">
+            <span class="price-lbl">Best Price</span>
+            <span class="price-sub" style="color:var(--gold)">Ask for stock</span>
+          </div>
+        </div>
+        <div class="product-card fade-up">
+          <div class="product-icon">🍎</div>
+          <div class="product-info">
+            <h4>Apple MacBook</h4>
+            <p>MacBook Air / Pro · Various specs</p>
+          </div>
+          <div class="product-price">
+            <span class="price-lbl">Best Price</span>
+            <span class="price-sub" style="color:var(--gold)">Limited stock</span>
+          </div>
+        </div>
+        <div class="product-card fade-up">
+          <div class="product-icon">📦</div>
+          <div class="product-info">
+            <h4>Bulk Corporate Orders</h4>
+            <p>10+ units · Custom specs · Invoice ready</p>
+          </div>
+          <div class="product-price">
+            <span class="price-lbl">Bulk Deal</span>
+            <span class="price-sub" style="color:var(--gold)">Negotiable pricing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section id="why" class="section" style="background:var(--navy)">
+    <div class="section-tag fade-up">Why Choose Us</div>
+    <h2 class="section-heading fade-up">Not Your Typical<br>Repair Shop.</h2>
+    <p class="section-sub fade-up">We've built our reputation on one thing: doing the job right, every single time.
+      Here's what makes us different from every other "computer repair" place in Belgaum.</p>
+    <div class="why-grid">
+      <div class="why-card fade-up">
+        <div class="why-num">01</div>
+        <h3>Free Diagnosis. Always.</h3>
+        <p>We don't charge to look at your device. Bring it in, we'll tell you exactly what's wrong and what it'll cost.
+          No surprises. No pressure.</p>
+      </div>
+      <div class="why-card fade-up">
+        <div class="why-num">02</div>
+        <h3>Genuine Parts Only</h3>
+        <p>We never use knockoff parts that fail in 3 months. Every replacement component is genuine or a
+          certified-compatible equivalent with a documented warranty.</p>
+      </div>
+      <div class="why-card fade-up">
+        <div class="why-num">03</div>
+        <h3>Fast Turnaround</h3>
+        <p>Most common repairs — screen, keyboard, battery, RAM — done the same day or within 24 hours. Because we know
+          you can't afford to be without your laptop.</p>
+      </div>
+      <div class="why-card fade-up">
+        <div class="why-num">04</div>
+        <h3>Transparent Pricing</h3>
+        <p>You'll know the cost before we touch anything. Our pricing is fair, honest, and never inflated with hidden
+          service charges or "system fees."</p>
+      </div>
+      <div class="why-card fade-up">
+        <div class="why-num">05</div>
+        <h3>All Brands, One Place</h3>
+        <p>HP, Dell, Lenovo, Apple, Acer, ASUS — plus printers from Canon and Epson. One shop. Every brand. No need to
+          run around Belgaum looking for brand-specific centers.</p>
+      </div>
+      <div class="why-card fade-up">
+        <div class="why-num">06</div>
+        <h3>After-Repair Support</h3>
+        <p>Got a question after taking your device home? Call or WhatsApp us. We don't disappear after the repair is
+          done. We're here as long as you need us.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="section">
+    <div style="text-align:center">
+      <div class="section-tag fade-up">Customer Reviews</div>
+      <h2 class="section-heading fade-up">Real People. Real Results.</h2>
+      <p class="section-sub fade-up" style="margin:0 auto 2.5rem">Don't take our word for it. Here's what Belgaum
+        customers are saying about us.</p>
+    </div>
+    <div class="marquee-outer">
+      <div class="testi-marquee-track">
+        <div class="testi-card">
+          <div class="quote-mark">"</div>
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="testi-text">"My laptop screen cracked the night before a presentation. I walked in at 10am and had
+            it back by 3pm. The screen looks brand new. Absolutely incredible service. Will never go anywhere else."</p>
+          <div class="testi-author">
+            <div class="avatar">RK</div>
+            <div>
+              <div class="author-name">Rajesh Kumar</div>
+              <div class="author-loc">Tilakwadi, Belgaum</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="quote-mark">"</div>
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="testi-text">"Bought a refurbished Dell laptop for my son's college. They gave us a 30-day warranty
+            and it's been 3 months — still running perfectly. Very professional and the pricing was totally fair."</p>
+          <div class="testi-author">
+            <div class="avatar">SP</div>
+            <div>
+              <div class="author-name">Sunita Patil</div>
+              <div class="author-loc">Khanapur Road, Belgaum</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="quote-mark">"</div>
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="testi-text">"Our office printer stopped working during a critical audit. These guys came in,
+            diagnosed the problem, had the part, and fixed it the next morning. Saved us from a massive headache.
+            10/10."</p>
+          <div class="testi-author">
+            <div class="avatar">AM</div>
+            <div>
+              <div class="author-name">Anand Mehta</div>
+              <div class="author-loc">Corporate Client, Belgaum</div>
+            </div>
+          </div>
+        </div>
+        <!-- duplicate -->
+        <div class="testi-card">
+          <div class="quote-mark">"</div>
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="testi-text">"My laptop screen cracked the night before a presentation. I walked in at 10am and had
+            it back by 3pm. The screen looks brand new. Absolutely incredible service. Will never go anywhere else."</p>
+          <div class="testi-author">
+            <div class="avatar">RK</div>
+            <div>
+              <div class="author-name">Rajesh Kumar</div>
+              <div class="author-loc">Tilakwadi, Belgaum</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="quote-mark">"</div>
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="testi-text">"Bought a refurbished Dell laptop for my son's college. They gave us a 30-day warranty
+            and it's been 3 months — still running perfectly. Very professional and the pricing was totally fair."</p>
+          <div class="testi-author">
+            <div class="avatar">SP</div>
+            <div>
+              <div class="author-name">Sunita Patil</div>
+              <div class="author-loc">Khanapur Road, Belgaum</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="quote-mark">"</div>
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="testi-text">"Our office printer stopped working during a critical audit. These guys came in,
+            diagnosed the problem, had the part, and fixed it the next morning. Saved us from a massive headache.
+            10/10."</p>
+          <div class="testi-author">
+            <div class="avatar">AM</div>
+            <div>
+              <div class="author-name">Anand Mehta</div>
+              <div class="author-loc">Corporate Client, Belgaum</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CORPORATE -->
+  <section id="corporate" class="section" style="background:var(--navy)">
+    <div class="corporate-card">
+      <div>
+        <div class="section-tag fade-up">Corporate &amp; Business</div>
+        <h2 class="section-heading fade-up">We Handle Your Tech<br>So You Handle Business</h2>
+        <p class="section-sub fade-up">We're a trusted partner for private limited companies, corporate offices,
+          educational institutions, and startups in Belgaum. Get a dedicated service account, bulk pricing, and priority
+          turnaround for your team's devices.</p>
+        <a href="https://wa.me/919945359032?text=Hi%2C+I%27m+interested+in+corporate+services" target="_blank"
+          class="btn-primary fade-up">💼 Enquire for Corporate Account</a>
+      </div>
+      <div class="perk-list">
+        <div class="perk-item fade-up">📋 &nbsp; GST Invoices &amp; Documentation</div>
+        <div class="perk-item fade-up">⚡ &nbsp; Priority Repair Slots for Corporate Clients</div>
+        <div class="perk-item fade-up">💰 &nbsp; Volume Discounts on Repairs &amp; Parts</div>
+        <div class="perk-item fade-up">📦 &nbsp; Bulk Refurbished Laptop Supply</div>
+        <div class="perk-item fade-up">🛡️ &nbsp; AMC (Annual Maintenance Contracts)</div>
+        <div class="perk-item fade-up">📞 &nbsp; Dedicated Support Line</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section id="location" class="section">
+    <div class="location-grid">
+      <div class="map-card fade-up">
+        <div class="map-placeholder">
+          <a href="https://maps.google.com/?q=Tilakwadi+Belgaum" target="_blank">
+            <div class="map-pin">📍</div>
+            <div class="map-text">Click to open in Google Maps</div>
+          </a>
+        </div>
+        <div class="map-info">
+          <h3>Jai Hanuman AP Computers</h3>
+          <div class="detail-row">📍 &nbsp;Opp Reliance Trends, Beside Thakur Peda, Below Pioneer Bank, Khanapur Road,
+            Tilakwadi, Belgaum</div>
+          <div class="detail-row">📞 &nbsp;<a href="tel:9945359032">9945359032</a></div>
+          <div class="detail-row">💬 &nbsp;<a href="https://wa.me/919945359032" target="_blank" class="green">WhatsApp
+              Us</a></div>
+          <div class="hours-grid">
+            <div>
+              <div class="hours-lbl">Mon – Sat</div>
+              <div class="hours-val green">9:30 AM – 8:00 PM</div>
+            </div>
+            <div>
+              <div class="hours-lbl">Sunday</div>
+              <div class="hours-val" style="color: var(--red);">Closed</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="cta-col fade-up">
+        <div class="section-tag">Ready to Get Started?</div>
+        <h2 class="section-heading">We're 5 Minutes Away.<br>Call or Walk In.</h2>
+        <p class="section-sub">No appointment needed for diagnostics. Walk in anytime during business hours and our team
+          will attend to you immediately.</p>
+        <a href="https://wa.me/919945359032" target="_blank" class="wide-btn green">💬 Chat on WhatsApp</a>
+        <a href="tel:9945359032" class="wide-btn red">📞 Call: 9945359032</a>
+        <a href="https://maps.google.com/?q=Tilakwadi+Belgaum" target="_blank" class="wide-btn outline">📍 Get
+          Directions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM -->
+  <div id="book" class="section" style="background:var(--navy)">
+    <div class="form-wrap fade-up">
+      <div class="form-accent"></div>
+      <div class="form-body">
+        <div class="form-header">
+          <div class="section-tag">Quick Enquiry</div>
+          <h2>Tell Us What's Wrong</h2>
+          <p>Fill this out and we'll get back to you within 30 minutes during business hours.</p>
+        </div>
+        <form id="enquiryForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fname">Your Name</label>
+              <input type="text" id="fname" placeholder="Ramesh Desai" required />
+            </div>
+            <div class="form-group">
+              <label for="fphone">Mobile Number</label>
+              <input type="tel" id="fphone" placeholder="9XXXXXXXXX" required />
+            </div>
+            <div class="form-group">
+              <label for="fbrand">Device Brand</label>
+              <select id="fbrand">
+                <option value="">Select Brand</option>
+                <option>HP</option>
+                <option>Dell</option>
+                <option>Lenovo</option>
+                <option>Apple</option>
+                <option>Acer</option>
+                <option>ASUS</option>
+                <option>Canon Printer</option>
+                <option>Epson Printer</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="fservice">Service Needed</label>
+              <select id="fservice">
+                <option value="">Select Service</option>
+                <option>Laptop Repair</option>
+                <option>Screen Replacement</option>
+                <option>Battery Replacement</option>
+                <option>Keyboard Repair</option>
+                <option>Virus Removal</option>
+                <option>OS Reinstallation</option>
+                <option>Printer Repair</option>
+                <option>Toner Refill</option>
+                <option>Desktop Repair</option>
+                <option>Buy Refurbished Laptop</option>
+                <option>Corporate Enquiry</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="fproblem">Describe the Problem</label>
+              <textarea id="fproblem"
+                placeholder="My laptop screen is cracked and the battery drains within 30 minutes..."></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn-submit">🔧 Send Enquiry — We'll Call You Back</button>
+          <div class="form-note">⚡ Average response time: under 30 minutes &nbsp;·&nbsp; 📞 Or just call: <a
+              href="tel:9945359032">9945359032</a></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-about">
+        <a class="logo-img" href="#hero" style="display:block;margin-bottom:0.8rem">
+          <svg width="44" height="44" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="100" r="98" fill="white" stroke="#333" stroke-width="2" />
+            <polygon points="52,145 90,55 108,55 75,145" fill="#E8192C" />
+            <polygon points="72,115 108,115 100,95 80,95" fill="white" />
+            <polygon points="95,55 128,55 148,145 110,145 104,125 126,125 112,82 100,82" fill="white" />
+            <rect x="98" y="55" width="18" height="90" fill="#111" />
+            <path d="M98 55 Q145 55 145 85 Q145 115 98 115 Z" fill="#111" />
+            <path d="M116 68 Q132 68 132 85 Q132 102 116 102 L116 68Z" fill="white" />
+            <rect x="118" y="125" width="28" height="14" rx="3" fill="#E8192C" />
+            <text x="100" y="178" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="18"
+              font-weight="900" fill="#111" letter-spacing="1">COMPUTERS</text>
+          </svg>
+        </a>
+        <p>Belgaum's most trusted laptop repair and refurbished laptop store. Serving individuals, businesses, and
+          institutions with honest, expert service.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="#services">Laptop Repair</a>
+        <a href="#services">Printer Service</a>
+        <a href="#services">Desktop Repair</a>
+        <a href="#services">Toner Refill</a>
+        <a href="#services">Software Issues</a>
+        <a href="#services">Spare Parts</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:9945359032">📞 9945359032</a>
+        <a href="https://wa.me/919945359032" target="_blank">💬 WhatsApp</a>
+        <a href="https://maps.google.com/?q=Tilakwadi+Belgaum" target="_blank">📍 Get Directions</a>
+        <a href="#book">📝 Book a Service</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 AP Computers, Belgaum. All rights reserved.</p>
+      <p>Opp Reliance Trends, Tilakwadi, Belgaum</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING ACTION BUTTONS -->
+  <div class="fab">
+    <a href="https://wa.me/919945359032" target="_blank" class="fab-btn fab-wa">💬 WhatsApp</a>
+    <a href="tel:9945359032" class="fab-btn fab-call">📞 Call Now</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
